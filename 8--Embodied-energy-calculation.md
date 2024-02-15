@@ -15,7 +15,7 @@
 | Total|4771.7899 |
 
 
-
+### Energy calculation 
 |consum aces |Specification as per BOM |  | |   |   |Qty | Total | |Unit embodied Energy|   |Total embodied Energy|
 |--|--|---|---|--|---|--|---|--|--|---|---|
 |               | Length (m)|Width (m)|Thickness (m)| Volume (m3) |Weight (kg)|    |Volume (m3)|Weight (kg)|MJ/m3|MJ/kg          |MJ
